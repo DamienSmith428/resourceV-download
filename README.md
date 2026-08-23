@@ -1,19 +1,20 @@
-# blueprintV — Frontend
+# resourceV — Frontend
 
-> **FiveM Livery Template Generator** · Made by [DS Customs](https://ds-customs.tebex.io)
+> **FiveM DLC RPF Extractor** · Made by [DS Customs](https://ds-customs.tebex.io)
 
-This repository is the static **GitHub Pages** website for [blueprintV](https://github.com/DamienSmith428/blueprintV-download) — a free Windows desktop app that automates UV-shell extraction and livery template generation for FiveM vehicle resources.
+This repository is the static **GitHub Pages** website for [resourceV](https://github.com/DamienSmith428/resourceV-download) — a free Windows desktop app that extracts `dlc.rpf` archives into ready-to-use FiveM resource folders, complete with an auto-generated `fxmanifest.lua`.
 
 ---
 
-## What Is blueprintV?
- 
-blueprintV is a **Windows desktop application** for FiveM vehicle creators. Drop your resource folder in and it:
+## What Is resourceV?
 
-- Reads every `.yft` model in the resource
-- Extracts real UV shells and renders them as wire-frame overlay **template PNGs** (up to 4096 × 4096)
-- Automatically patches `carcols.meta` and `carvariations.meta` with correct livery slot entries
-- Backs up original meta files before making any changes
+resourceV is a **Windows desktop application** for FiveM vehicle modders. Drop your `dlc.rpf` files in and it:
+
+- Reads every file entry inside the RPF archive(s)
+- Detects vehicle model names automatically from `vehicles.meta`
+- Sorts stream files (`.yft`, `.ytd`, `.ydd`, etc.) and data files (`.meta`, `.xml`, `.ymt`) into per-model sub-folders
+- Generates a complete `fxmanifest.lua` with wildcard `files` paths and correctly typed `data_file` entries
+- Supports queuing multiple RPFs to pack into a single resource
 
 No subscriptions. No backend. Completely free to use.
 
@@ -33,13 +34,13 @@ No subscriptions. No backend. Completely free to use.
 
 | | |
 |---|---|
-| 🔗 Live Site | [damiensmith428.github.io/blueprintV-download](https://damiensmith428.github.io/blueprintV-download) |
+| 🔗 Live Site | [damiensmith428.github.io/resourceV-download](https://damiensmith428.github.io/resourceV-download) |
 | 💬 Discord | [discord.gg/HfaZHm5qJQ](https://discord.gg/HfaZHm5qJQ) |
 | 🛒 DS Customs Store | [ds-customs.tebex.io](https://ds-customs.tebex.io) |
-| 📦 Latest Release | [Releases](https://github.com/DamienSmith428/blueprintV-download/releases/latest) |
+| 📦 Latest Release | [Releases](https://github.com/DamienSmith428/resourceV-download/releases/latest) |
 
 ---
 
 ## License
 
-blueprintV is free to use. Redistribution or resale of the application is not permitted without explicit permission from DS Customs.
+resourceV is free to use. Redistribution or resale of the application is not permitted without explicit permission from DS Customs.
